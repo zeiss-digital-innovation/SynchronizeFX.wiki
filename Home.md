@@ -1,1 +1,1 @@
-Welcome to the SynchronizeFX wiki!
+[HowTo](https://github.com/saxsys/SynchronizeFX/blob/master/src/site/markdown/howto.md)
